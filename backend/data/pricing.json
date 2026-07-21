@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "fetchedAt": "2026-07-18T00:00:00Z",
+    "source": "Stored seed snapshot; only npm run refresh-pricing may replace it."
+  },
+  "aws": {
+    "regions": {
+      "us-east-1": {
+        "compute": {
+          "small": 31,
+          "medium": 125,
+          "large": 501
+        },
+        "database": {
+          "small": 28,
+          "medium": 116,
+          "large": 465
+        },
+        "storage": {
+          "small": 3,
+          "medium": 23,
+          "large": 115
+        },
+        "serverless": {
+          "small": 1,
+          "medium": 9,
+          "large": 45
+        },
+        "cdn": {
+          "small": 9,
+          "medium": 36,
+          "large": 144
+        },
+        "load_balancer": {
+          "small": 18,
+          "medium": 28,
+          "large": 54
+        }
+      },
+      "us-west-1": {
+        "compute": {
+          "small": 35,
+          "medium": 140,
+          "large": 561
+        },
+        "database": {
+          "small": 31,
+          "medium": 130,
+          "large": 521
+        },
+        "storage": {
+          "small": 3,
+          "medium": 26,
+          "large": 129
+        },
+        "serverless": {
+          "small": 1,
+          "medium": 10,
+          "large": 50
+        },
+        "cdn": {
+          "small": 10,
+          "medium": 40,
+          "large": 161
+        },
+        "load_balancer": {
+          "small": 20,
+          "medium": 31,
+          "large": 60
+        }
+      },
+      "ap-south-1": {
+        "compute": {
+          "small": 28,
+          "medium": 112,
+          "large": 451
+        },
+        "database": {
+          "small": 25,
+          "medium": 104,
+          "large": 418
+        },
+        "storage": {
+          "small": 3,
+          "medium": 21,
+          "large": 104
+        },
+        "serverless": {
+          "small": 1,
+          "medium": 8,
+          "large": 40
+        },
+        "cdn": {
+          "small": 8,
+          "medium": 32,
+          "large": 130
+        },
+        "load_balancer": {
+          "small": 16,
+          "medium": 25,
+          "large": 49
+        }
+      },
+      "ap-south-2": {
+        "compute": {
+          "small": 30,
+          "medium": 120,
+          "large": 481
+        },
+        "database": {
+          "small": 27,
+          "medium": 111,
+          "large": 446
+        },
+        "storage": {
+          "small": 3,
+          "medium": 22,
+          "large": 110
+        },
+        "serverless": {
+          "small": 1,
+          "medium": 9,
+          "large": 43
+        },
+        "cdn": {
+          "small": 9,
+          "medium": 35,
+          "large": 138
+        },
+        "load_balancer": {
+          "small": 17,
+          "medium": 27,
+          "large": 52
+        }
+      }
+    }
+  },
+  "baselines": {
+    "azure": {
+      "compute": {
+        "small": 33,
+        "medium": 131,
+        "large": 526
+      },
+      "database": {
+        "small": 29,
+        "medium": 122,
+        "large": 488
+      },
+      "storage": {
+        "small": 3,
+        "medium": 24,
+        "large": 121
+      },
+      "serverless": {
+        "small": 1,
+        "medium": 9,
+        "large": 47
+      },
+      "cdn": {
+        "small": 9,
+        "medium": 38,
+        "large": 151
+      },
+      "load_balancer": {
+        "small": 19,
+        "medium": 29,
+        "large": 57
+      }
+    },
+    "gcp": {
+      "compute": {
+        "small": 29,
+        "medium": 119,
+        "large": 476
+      },
+      "database": {
+        "small": 27,
+        "medium": 110,
+        "large": 442
+      },
+      "storage": {
+        "small": 3,
+        "medium": 22,
+        "large": 109
+      },
+      "serverless": {
+        "small": 1,
+        "medium": 9,
+        "large": 43
+      },
+      "cdn": {
+        "small": 9,
+        "medium": 34,
+        "large": 137
+      },
+      "load_balancer": {
+        "small": 17,
+        "medium": 27,
+        "large": 51
+      }
+    }
+  }
+}

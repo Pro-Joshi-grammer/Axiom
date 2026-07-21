@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0E0F14;
+    color: #ECEDF2;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2F3445; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3D4258; }
+
+  /* Focus ring */
+  :focus-visible {
+    outline: 2px solid #E8A838;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .card-base {
+    @apply rounded-xl border transition-all duration-200;
+    border-color: #262A38;
+    background-color: #15171F;
+  }
+  .card-base:hover {
+    border-color: #32374A;
+    background-color: #1D202B;
+  }
+  .card-active {
+    border-color: #E8A838;
+    box-shadow: 0 0 0 1px rgba(232, 168, 56, 0.2), 0 4px 12px rgba(232, 168, 56, 0.08);
+  }
+  .btn-primary {
+    @apply inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-[13px] font-medium text-white transition-all duration-200;
+    background: linear-gradient(135deg, #D97706, #E8A838);
+  }
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #B45C0A, #D97706);
+    box-shadow: 0 4px 12px rgba(232, 168, 56, 0.25);
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-[13px] font-medium transition-all duration-200;
+    border: 1px solid #262A38;
+    color: #979BB0;
+    background-color: #15171F;
+  }
+  .btn-secondary:hover {
+    border-color: #32374A;
+    color: #ECEDF2;
+    background-color: #1D202B;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium;
+    background-color: rgba(232, 168, 56, 0.1);
+    color: #E8A838;
+  }
+  .chip-provider {
+    @apply text-[9px] px-1.5 py-0.5 rounded font-semibold uppercase;
+  }
+
+  /* ReactFlow custom overrides */
+  .react-flow__background {
+    background-color: #0E0F14 !important;
+  }
+  .react-flow__controls-button {
+    background-color: #15171F !important;
+    border-color: #262A38 !important;
+    color: #979BB0 !important;
+    fill: #979BB0 !important;
+  }
+  .react-flow__controls-button:hover {
+    background-color: #1D202B !important;
+  }
+  .react-flow__minimap {
+    background-color: #15171F !important;
+  }
+  .react-flow__attribution {
+    display: none !important;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .bg-grid {
+    background-size: 20px 20px;
+    background-image:
+      linear-gradient(to right, rgba(232, 168, 56, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(232, 168, 56, 0.03) 1px, transparent 1px);
+  }
+  .bg-grid-dot {
+    background-size: 20px 20px;
+    background-image: radial-gradient(circle, rgba(232, 168, 56, 0.08) 1px, transparent 1px);
+  }
+}

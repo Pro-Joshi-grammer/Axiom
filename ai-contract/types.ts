@@ -1,0 +1,9 @@
+export type Category='compute'|'database'|'storage'|'serverless'|'cdn'|'load_balancer';
+export type Provider='aws'|'azure'|'gcp';
+export type Tier='small'|'medium'|'large';
+export type GraphNode={id:string;category:Category;provider:Provider;tier:Tier;label:string};
+export type GraphEdge={from:string;to:string};
+export type Graph={nodes:GraphNode[];edges:GraphEdge[]};
+export type Finding={severity:'low'|'medium'|'high';nodeId:string;issue:string;suggestion:string};
+export type GraphResponse=Graph;
+export type InstructResponse={graph?:Graph;explanation:string;findings?:Finding[]};

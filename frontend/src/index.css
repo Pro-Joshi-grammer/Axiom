@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #0B0C0F;
+  --bg-surface-1: #141519;
+  --bg-surface-2: #1C1E24;
+  --border: #24262C;
+  --border-strong: #2F323A;
+  --text-primary: #F1F2F4;
+  --text-secondary: #989BA4;
+  --text-muted: #65676F;
+  --accent-primary: #6366F1;
+  --accent-primary-hover: #4F46E5;
+  --accent-primary-bg: rgba(99, 102, 241, 0.14);
+  --status-good: #34D399;
+  --status-good-bg: rgba(52, 211, 153, 0.12);
+  --status-warning: #F0A840;
+  --status-warning-bg: rgba(240, 168, 64, 0.12);
+  --status-danger: #F0555B;
+  --status-danger-bg: rgba(240, 85, 91, 0.12);
+  --status-info: #4EA1F3;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* React Flow custom styles */
+.react-flow__node {
+  border: none !important;
+}
+
+.react-flow__edge-path {
+  stroke: var(--border-strong);
+  stroke-width: 2;
+}
+
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+  background: var(--border-strong);
+  border: 1px solid var(--text-muted);
+}
+
+.react-flow__controls button {
+  background: var(--bg-surface-1) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border) !important;
+}
+
+.react-flow__controls button:hover {
+  background: var(--bg-surface-2) !important;
+}
+
+.react-flow__minimap {
+  background: var(--bg-surface-1) !important;
+}
+
+@keyframes travel-clockwise {
+  0% {
+    offset-distance: 0%;
+  }
+  100% {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes travel-counterclockwise {
+  0% {
+    offset-distance: 100%;
+  }
+  100% {
+    offset-distance: 0%;
+  }
+}
+
+.ai-glow-btn {
+  position: relative;
+  height: 38px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 11px;
+  color: #e4e4e7; /* zinc-200 */
+  border-radius: 9999px;
+  background: #18181b; /* zinc-900 */
+  border: 1px solid rgba(255, 255, 255, 0.08); /* fallback border */
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  outline: none;
+  overflow: hidden;
+}
+
+.ai-glow-btn:hover {
+  transform: scale(1.02);
+  color: #ffffff;
+}
+
+.ai-glow-btn::before {
+  content: '';
+  position: absolute;
+  inset: -150%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0%,
+    rgba(59, 130, 246, 0.15) 15%, /* blue */
+    rgba(6, 182, 212, 0.25) 30%,  /* cyan */
+    rgba(139, 92, 246, 0.15) 45%, /* purple */
+    transparent 60%,
+    transparent 100%
+  );
+  animation: rotate-glow 8s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Inner overlay to keep background dark and text readable */
+.ai-glow-btn::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: #18181b;
+  border-radius: 9999px;
+  z-index: 2;
+  transition: background 0.2s ease;
+}
+
+.ai-glow-btn:hover::after {
+  background: #27272a; /* zinc-800 on hover */
+}
+
+/* Make text and icon appear above the gradient and mask */
+.ai-glow-btn > span,
+.ai-glow-btn > svg {
+  position: relative;
+  z-index: 3;
+}
+
+@keyframes rotate-glow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-glow-btn::before {
+    animation: none !important;
+  }
+}

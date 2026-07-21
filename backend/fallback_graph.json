@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "category": "cdn",
+      "provider": "aws",
+      "tier": "small",
+      "label": "Global CDN (CloudFront)"
+    },
+    {
+      "id": "n2",
+      "category": "load_balancer",
+      "provider": "aws",
+      "tier": "small",
+      "label": "Application Load Balancer (ALB)"
+    },
+    {
+      "id": "n3",
+      "category": "compute",
+      "provider": "aws",
+      "tier": "medium",
+      "label": "Web Application Server (EC2)"
+    },
+    {
+      "id": "n4",
+      "category": "database",
+      "provider": "aws",
+      "tier": "medium",
+      "label": "Relational Database (RDS)"
+    },
+    {
+      "id": "n5",
+      "category": "storage",
+      "provider": "aws",
+      "tier": "medium",
+      "label": "Asset Storage Bucket (S3)"
+    }
+  ],
+  "edges": [
+    { "from": "n1", "to": "n2" },
+    { "from": "n2", "to": "n3" },
+    { "from": "n3", "to": "n4" },
+    { "from": "n3", "to": "n5" }
+  ]
+}
