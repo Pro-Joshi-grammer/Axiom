@@ -5,6 +5,7 @@ AI Cloud Architecture Designer & Optimizer.
 Design, price, review, and export cloud architecture — all on one canvas. No more juggling five tabs.
 
 🎥 **Demo:**  [https://youtu.be/_1bOpLpO9lI]
+
 🌐 **Live app:** [http://ec2-52-55-252-159.compute-1.amazonaws.com]
 
 ---
@@ -46,7 +47,8 @@ Codex also handled the grunt work — registry entries, route scaffolding, Terra
 
 | Cross-Cloud Comparison | AI Assistant |
 |---|---|
-| ![Comparison](./docs/Cloud_comparison.png) | ![AI Assistant](./docs/images/AI_chat.png) |
+| ![Comparison](./docs/Compare_cloud.png) | ![AI Assistant](./docs/AI_chat.png) |
+ 
 
 ## Tech used
 
